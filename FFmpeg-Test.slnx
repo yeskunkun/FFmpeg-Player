@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FFmpeg-Test/FFmpeg-Test.vcxproj" Id="13971e62-b3eb-431d-b7cc-af5c17ca3d80" />
+</Solution>
