@@ -1,5 +1,5 @@
 ﻿#include "resource.h"
-#include "../../ClassFourGradeSevenMessageCollector/ExternAPI-MSGCLT/Logger.h"
+#include "../Logger.h"
 #include <windows.h>
 #include <mmsystem.h>
 #include <cstdio>
